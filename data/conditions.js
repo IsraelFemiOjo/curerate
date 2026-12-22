@@ -59,7 +59,7 @@ export const conditions = [
   { slug: 'malaria', name: 'Malaria', trialQuery: 'Malaria', status: null },
   { slug: 'lassa-fever', name: 'Lassa fever', trialQuery: 'Lassa Fever', status: null },
   { slug: 'hiv', name: 'HIV', trialQuery: 'HIV', status: null },
-  { slug: 'hypertension', name: 'Hypertension', status: null },
+  { slug: 'hypertension', name: 'Hypertension', trialQuery: 'Hypertension', status: null },
 ];
 
 export const statusLabels = {

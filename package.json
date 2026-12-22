@@ -2,11 +2,13 @@
   "name": "curerate",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "fetch-trials": "node scripts/fetch-trials.mjs"
   },
   "dependencies": {
     "next": "16.5.3",

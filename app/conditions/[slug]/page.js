@@ -1,5 +1,19 @@
 import { conditions, getCondition } from '@/data/conditions';
 import StatusChip from '@/components/StatusChip';
+import { readFile } from 'node:fs/promises';
+
+// Reads the trial summary the daily script saved. Returns null if there isn't one yet.
+async function getTrials(slug) {
+  try {
+    return JSON.parse(await readFile(`data/trials/${slug}.json`, 'utf8'));
+  } catch {
+    return null;
+  }
+}
+
+// Turns RECRUITING into "Recruiting" and PHASE2 into "Phase 2".
+const nice = (s) => s.charAt(0) + s.slice(1).toLowerCase().replaceAll('_', ' ');
+const phase = (p) => p.replace('PHASE', 'Phase ').replace('EARLY_', 'Early ').replace('NA', 'No phase');
 
 // [slug] in the folder name means one template makes a page per condition:
 // /conditions/sickle-cell, /conditions/malaria, and so on.
@@ -18,6 +32,7 @@ export async function generateMetadata({ params }) {
 export default async function ConditionPage({ params }) {
   const { slug } = await params;
   const c = getCondition(slug);
+  const trials = await getTrials(slug);
 
   // Conditions we haven't researched yet get a short holding page.
   if (!c.summary) {
@@ -85,10 +100,70 @@ export default async function ConditionPage({ params }) {
         </div>
       </section>
 
+      {/* 5. Live trial data from ClinicalTrials.gov, refreshed daily */}
+      {trials && (
+        <section className="section">
+          <div className="container">
+            <h2>Clinical trials</h2>
+            <p className="quiet">
+              From ClinicalTrials.gov. Last checked {trials.checked}.
+            </p>
+            <div className="grid">
+              <div className="card">
+                <div className="figure-value">{trials.total.toLocaleString()}</div>
+                <p>Trials registered</p>
+              </div>
+              <div className="card">
+                <div className="figure-value">{trials.running.toLocaleString()}</div>
+                <p>Running now</p>
+              </div>
+              <div className="card">
+                <div className="figure-value">{trials.stopped.toLocaleString()}</div>
+                <p>Stopped early</p>
+              </div>
+              <div className="card">
+                <div className="figure-value">{trials.inNigeria.toLocaleString()}</div>
+                <p>With a site in Nigeria</p>
+              </div>
+            </div>
+
+            <h3 className="subhead">Recently updated trials</h3>
+            <ul className="trial-list">
+              {trials.latestRunning.map((t) => (
+                <li key={t.id}>
+                  <a href={t.url}>{t.title}</a>
+                  <div className="quiet">
+                    {nice(t.status)}
+                    {t.phases.length > 0 && ` · ${t.phases.map(phase).join(', ')}`}
+                    {t.lastUpdate && ` · Updated ${t.lastUpdate}`}
+                  </div>
+                </li>
+              ))}
+            </ul>
+
+            {trials.latestStopped.length > 0 && (
+              <>
+                <h3 className="subhead">Trials that stopped, and why</h3>
+                <ul className="trial-list">
+                  {trials.latestStopped.map((t) => (
+                    <li key={t.id}>
+                      <a href={t.url}>{t.title}</a>
+                      <div className="quiet">
+                        {nice(t.status)}: {t.whyStopped}
+                      </div>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
+          </div>
+        </section>
+      )}
+
       {/* 5. Research trail */}
       <section className="section">
         <div className="container">
-          <h2>Research and clinical trials</h2>
+          <h2>Research</h2>
           <ul className="timeline">
             {c.research.map((r) => (
               <li key={r.title}>

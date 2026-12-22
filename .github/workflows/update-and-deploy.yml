@@ -1,0 +1,61 @@
+# Runs every day: fetches fresh trial data, saves it if anything changed,
+# then rebuilds the site and puts it on GitHub Pages.
+name: Update data and deploy
+
+on:
+  schedule:
+    - cron: '17 5 * * *' # every day at 05:17 UTC (06:17 in Nigeria)
+  push:
+    branches: [main] # also runs whenever new code is pushed
+  workflow_dispatch: # adds a "Run workflow" button on GitHub
+
+permissions:
+  contents: write # lets it save the new data back to the repo
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch trials from ClinicalTrials.gov
+        run: node scripts/fetch-trials.mjs
+      - name: Save the data if it changed
+        run: |
+          git config user.name "CureRate bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/trials
+          git diff --cached --quiet || (git commit -m "Update trial data" && git push)
+
+  deploy:
+    needs: update-data
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main # picks up the data saved in the step above
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Build the site
+        run: npm run build
+        env:
+          PAGES_BASE_PATH: /curerate
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+      - id: deployment
+        uses: actions/deploy-pages@v4

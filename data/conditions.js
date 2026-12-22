@@ -6,6 +6,7 @@ export const conditions = [
   {
     slug: 'sickle-cell',
     name: 'Sickle cell disease',
+    trialQuery: 'Sickle Cell Disease', // the search term sent to ClinicalTrials.gov
     status: 'treatable',
     summary:
       'Sickle cell disease is an inherited condition that affects red blood cells. A child is born with it when both parents pass on the sickle cell gene. It can cause pain, infections and damage to organs.',
@@ -55,9 +56,9 @@ export const conditions = [
     ],
     habits: [], // Filled from WHO and NHS guidelines in the next step.
   },
-  { slug: 'malaria', name: 'Malaria', status: null },
-  { slug: 'lassa-fever', name: 'Lassa fever', status: null },
-  { slug: 'hiv', name: 'HIV', status: null },
+  { slug: 'malaria', name: 'Malaria', trialQuery: 'Malaria', status: null },
+  { slug: 'lassa-fever', name: 'Lassa fever', trialQuery: 'Lassa Fever', status: null },
+  { slug: 'hiv', name: 'HIV', trialQuery: 'HIV', status: null },
   { slug: 'hypertension', name: 'Hypertension', status: null },
 ];
 

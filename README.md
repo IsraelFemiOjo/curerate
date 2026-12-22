@@ -21,3 +21,5 @@ Save any file and the page updates by itself.
 | `app/conditions/[slug]/page.js` | The template for every condition page. |
 | `data/conditions.js` | All the content and figures, with sources. |
 | `components/StatusChip.js` | The coloured status label. |
+| `scripts/fetch-trials.mjs` | Downloads trial data from ClinicalTrials.gov into `data/trials/`. |
+| `.github/workflows/update-and-deploy.yml` | Runs the script every day, then rebuilds and publishes the site. |

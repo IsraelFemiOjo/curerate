@@ -155,7 +155,7 @@ h3 {
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
   gap: var(--space);
 }
 
@@ -237,6 +237,31 @@ h3 {
   background: var(--accent-soft);
   border-radius: var(--radius);
   padding: 20px;
+}
+
+/* ===== Trial list ===== */
+.subhead {
+  font-size: 18px;
+  margin-top: 32px;
+}
+
+.trial-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.trial-list li {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 16px;
+  margin-bottom: 8px;
+}
+
+.trial-list a {
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
 }
 
 /* ===== Footer ===== */

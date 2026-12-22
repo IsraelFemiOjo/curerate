@@ -1,0 +1,138 @@
+{
+  "checked": "2026-12-22",
+  "total": 12717,
+  "running": 2262,
+  "completed": 7222,
+  "stopped": 1136,
+  "inNigeria": 45,
+  "latestRunning": [
+    {
+      "id": "NCT06554340",
+      "title": "Vascular Mechanisms, Functional Outcomes, & Exercise Among Persons With Multiple Sclerosis With Hypertension",
+      "status": "RECRUITING",
+      "whyStopped": null,
+      "phases": [
+        "NA"
+      ],
+      "started": "2025-04-15",
+      "lastUpdate": "2026-12-22",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT06554340"
+    },
+    {
+      "id": "NCT08007116",
+      "title": "Risk-Benefit of Esophageal Capsule Screening for High-Risk Varices in Children",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "whyStopped": null,
+      "phases": [],
+      "started": "2026-07-01",
+      "lastUpdate": "2026-12-22",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT08007116"
+    },
+    {
+      "id": "NCT08008481",
+      "title": "The Effects of High Oat Protein Product Consumption on Blood Pressure Control in Hypertensive Adults",
+      "status": "NOT_YET_RECRUITING",
+      "whyStopped": null,
+      "phases": [
+        "NA"
+      ],
+      "started": "2027-02-01",
+      "lastUpdate": "2026-12-22",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT08008481"
+    },
+    {
+      "id": "NCT08006700",
+      "title": "A Prospective Study to Evaluate the Safety and Preliminary Performance of the Intercil Implant in Lowering Intraocular Pressure in the Implanted Eyes of Adults With Primary Open Glaucoma in Whom Previous Medical and Surgical Treatment Has Failed.",
+      "status": "RECRUITING",
+      "whyStopped": null,
+      "phases": [
+        "NA"
+      ],
+      "started": "2026-12",
+      "lastUpdate": "2026-12-22",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT08006700"
+    },
+    {
+      "id": "NCT04651530",
+      "title": "Endoscopic Cyclophotocoagulation in Normal Tension Glaucoma",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "whyStopped": null,
+      "phases": [
+        "NA"
+      ],
+      "started": "2020-12-08",
+      "lastUpdate": "2026-12-22",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT04651530"
+    }
+  ],
+  "latestStopped": [
+    {
+      "id": "NCT00213941",
+      "title": "Study Protocol Evaluating Transient Tachypnoea of the Newborn in Term and Near Term Neonates",
+      "status": "TERMINATED",
+      "whyStopped": "Study terminated by the sponsor",
+      "phases": [
+        "NA"
+      ],
+      "started": "2004-11",
+      "lastUpdate": "2026-12-21",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT00213941"
+    },
+    {
+      "id": "NCT03569735",
+      "title": "Nanshan Elderly Cohort Study",
+      "status": "TERMINATED",
+      "whyStopped": "the study was stopped due to funding issues",
+      "phases": [],
+      "started": "2018-05-26",
+      "lastUpdate": "2026-12-21",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT03569735"
+    },
+    {
+      "id": "NCT05203510",
+      "title": "A Study of a Mean Pulmonary Artery Pressure-Targeted Approach With Early and Rapid Treprostinil Therapy to Reverse Right Ventricular Remodeling in Participants With Pulmonary Arterial Hypertension",
+      "status": "TERMINATED",
+      "whyStopped": "Sponsor decision; long-term follow-up not required beyond primary endpoint.",
+      "phases": [
+        "PHASE4"
+      ],
+      "started": "2022-10-20",
+      "lastUpdate": "2026-12-17",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT05203510"
+    },
+    {
+      "id": "NCT06833190",
+      "title": "REGN5381 in Adult Participants With Uncontrolled Hypertension",
+      "status": "TERMINATED",
+      "whyStopped": "Sponsor decision",
+      "phases": [
+        "PHASE2"
+      ],
+      "started": "2025-04-16",
+      "lastUpdate": "2026-12-14",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT06833190"
+    },
+    {
+      "id": "NCT05201144",
+      "title": "A Trial of Phosphodiesterase-5 Inhibitor in Neonatal Congenital Diaphragmatic Hernia (TOP-CDH)",
+      "status": "TERMINATED",
+      "whyStopped": "No additional funding",
+      "phases": [
+        "PHASE2"
+      ],
+      "started": "2022-09-15",
+      "lastUpdate": "2026-12-14",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT05201144"
+    }
+  ]
+}

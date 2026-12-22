@@ -42,6 +42,13 @@ export default async function ConditionPage({ params }) {
           <h1>{c.name}</h1>
           <StatusChip status={null} />
           <p className="quiet">This page is not ready yet.</p>
+          {trials && (
+            <p>
+              {trials.total.toLocaleString()} clinical trials registered,{' '}
+              {trials.running.toLocaleString()} running now. From ClinicalTrials.gov, last
+              checked {trials.checked}.
+            </p>
+          )}
         </div>
       </section>
     );

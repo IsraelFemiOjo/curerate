@@ -52,7 +52,8 @@ async function details(ids) {
       id: p.uid,
       title: p.title,
       journal: p.fulljournalname || p.source,
-      date: p.pubdate,
+      // epubdate is when the paper went online; pubdate can be a future print issue.
+      date: p.epubdate || p.pubdate,
       url: `https://pubmed.ncbi.nlm.nih.gov/${p.uid}/`,
     }));
 }

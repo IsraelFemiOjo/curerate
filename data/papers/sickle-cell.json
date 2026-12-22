@@ -4,13 +4,6 @@
   "lastYearNigeria": 100,
   "latest": [
     {
-      "id": "42880434",
-      "title": "Impact of temperature on hemoglobin stability in dried blood spots for newborn screening for sickle cell disease.",
-      "journal": "Clinica chimica acta; international journal of clinical chemistry",
-      "date": "2026 Oct 15",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42880434/"
-    },
-    {
       "id": "42988273",
       "title": "Fetal hemoglobin and sickle cell retinopathy: A systematic review and meta-analysis.",
       "journal": "Survey of ophthalmology",
@@ -25,11 +18,11 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42982107/"
     },
     {
-      "id": "42551705",
-      "title": "The utilization of multiplex PCR with fragment analysis for carrier screening of spinal muscular atrophy.",
+      "id": "42880434",
+      "title": "Impact of temperature on hemoglobin stability in dried blood spots for newborn screening for sickle cell disease.",
       "journal": "Clinica chimica acta; international journal of clinical chemistry",
-      "date": "2026 Aug 4",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42551705/"
+      "date": "2026 Oct 15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42880434/"
     },
     {
       "id": "42790012",
@@ -37,6 +30,13 @@
       "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
       "date": "2026 Sep 23",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42790012/"
+    },
+    {
+      "id": "42551705",
+      "title": "The utilization of multiplex PCR with fragment analysis for carrier screening of spinal muscular atrophy.",
+      "journal": "Clinica chimica acta; international journal of clinical chemistry",
+      "date": "2026 Aug 4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42551705/"
     }
   ],
   "latestNigeria": [

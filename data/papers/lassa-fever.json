@@ -4,13 +4,6 @@
   "lastYearNigeria": 53,
   "latest": [
     {
-      "id": "42913160",
-      "title": "Lassa fever prediction using data from Nigeria's national surveillance registry.",
-      "journal": "Computational biology and chemistry",
-      "date": "2026 Oct 21",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42913160/"
-    },
-    {
       "id": "43212643",
       "title": "Conducting clinical trials during emerging infectious disease outbreaks in Africa: integrating methodological, ethical, regulatory, and operational perspectives.",
       "journal": "Tropical diseases, travel medicine and vaccines",
@@ -37,16 +30,16 @@
       "journal": "Journal of clinical microbiology",
       "date": "2026 Dec 17",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43202891/"
-    }
-  ],
-  "latestNigeria": [
+    },
     {
       "id": "42913160",
       "title": "Lassa fever prediction using data from Nigeria's national surveillance registry.",
       "journal": "Computational biology and chemistry",
       "date": "2026 Oct 21",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42913160/"
-    },
+    }
+  ],
+  "latestNigeria": [
     {
       "id": "43212643",
       "title": "Conducting clinical trials during emerging infectious disease outbreaks in Africa: integrating methodological, ethical, regulatory, and operational perspectives.",
@@ -67,6 +60,13 @@
       "journal": "Virus research",
       "date": "2026 Nov 13",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43025705/"
+    },
+    {
+      "id": "42913160",
+      "title": "Lassa fever prediction using data from Nigeria's national surveillance registry.",
+      "journal": "Computational biology and chemistry",
+      "date": "2026 Oct 21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42913160/"
     },
     {
       "id": "42060538",

@@ -25,28 +25,21 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42805402/"
     },
     {
+      "id": "42866579",
+      "title": "Data-based modeling analysis of transfusion-transmitted malaria.",
+      "journal": "Infectious Disease Modelling",
+      "date": "2026 Sep 26",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42866579/"
+    },
+    {
       "id": "42727755",
       "title": "Stage-specific expression and localization of ETRAMP4 during gametocyte development in the malaria parasite Plasmodium falciparum.",
       "journal": "Parasitology international",
       "date": "2026 Sep 11",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42727755/"
-    },
-    {
-      "id": "42866579",
-      "title": "Data-based modeling analysis of transfusion-transmitted malaria.",
-      "journal": "Infectious Disease Modelling",
-      "date": "2026 Sep 26",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42866579/"
     }
   ],
   "latestNigeria": [
-    {
-      "id": "42866579",
-      "title": "Data-based modeling analysis of transfusion-transmitted malaria.",
-      "journal": "Infectious Disease Modelling",
-      "date": "2026 Sep 26",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42866579/"
-    },
     {
       "id": "43219715",
       "title": "A chance-constrained optimal control model framework for malaria eradication in Nigeria.",
@@ -60,6 +53,13 @@
       "journal": "Computational biology and chemistry",
       "date": "2026 Oct 21",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42913160/"
+    },
+    {
+      "id": "42866579",
+      "title": "Data-based modeling analysis of transfusion-transmitted malaria.",
+      "journal": "Infectious Disease Modelling",
+      "date": "2026 Sep 26",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42866579/"
     },
     {
       "id": "42463059",

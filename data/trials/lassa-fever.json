@@ -1,0 +1,113 @@
+{
+  "checked": "2026-12-22",
+  "total": 20,
+  "running": 5,
+  "completed": 10,
+  "stopped": 4,
+  "inNigeria": 7,
+  "latestRunning": [
+    {
+      "id": "NCT05868733",
+      "title": "A Lassa Fever Vaccine Trial in Adults and Children Residing in West Africa",
+      "status": "RECRUITING",
+      "whyStopped": null,
+      "phases": [
+        "PHASE2"
+      ],
+      "started": "2024-03-06",
+      "lastUpdate": "2026-10-23",
+      "inNigeria": true,
+      "url": "https://clinicaltrials.gov/study/NCT05868733"
+    },
+    {
+      "id": "NCT07833436",
+      "title": "A Trial to Evaluate the Safety, Immunogenicity and the Optimal Dose of MOPEVAC-Las Vaccine Candidate Against Lassa Fever",
+      "status": "RECRUITING",
+      "whyStopped": null,
+      "phases": [
+        "PHASE1"
+      ],
+      "started": "2026-09-28",
+      "lastUpdate": "2026-10-13",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT07833436"
+    },
+    {
+      "id": "NCT07681752",
+      "title": "Clinical Validation of Isothermal Nucleic Acid Amplification Bioassays Modules - GUINEA",
+      "status": "NOT_YET_RECRUITING",
+      "whyStopped": null,
+      "phases": [],
+      "started": "2027-01",
+      "lastUpdate": "2026-07-02",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT07681752"
+    },
+    {
+      "id": "NCT06212336",
+      "title": "ISTH/ANRS 0409s INTEGRATE Lassa Fever Study",
+      "status": "RECRUITING",
+      "whyStopped": null,
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "started": "2025-05-02",
+      "lastUpdate": "2026-02-04",
+      "inNigeria": true,
+      "url": "https://clinicaltrials.gov/study/NCT06212336"
+    },
+    {
+      "id": "NCT06222723",
+      "title": "LAssa Fever Adjunct Treatment With DEXamethasone",
+      "status": "RECRUITING",
+      "whyStopped": null,
+      "phases": [
+        "PHASE2"
+      ],
+      "started": "2024-02-05",
+      "lastUpdate": "2025-02-06",
+      "inNigeria": true,
+      "url": "https://clinicaltrials.gov/study/NCT06222723"
+    }
+  ],
+  "latestStopped": [
+    {
+      "id": "NCT02483260",
+      "title": "Intravenous Ribavirin Protocol to Treat Individuals With Viral Hemorrhagic Fever",
+      "status": "SUSPENDED",
+      "whyStopped": "Product expired, new lots are not available.",
+      "phases": [
+        "NA"
+      ],
+      "started": "2016-06-16",
+      "lastUpdate": "2026-07-07",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT02483260"
+    },
+    {
+      "id": "NCT07419373",
+      "title": "ARN-75039 Lassa Fever Treatment in West Africa",
+      "status": "SUSPENDED",
+      "whyStopped": "Study placed on FDA full clinical hold on 03JUN2026; enrollment and study drug administration are suspended pending resolution",
+      "phases": [
+        "PHASE2"
+      ],
+      "started": "2026-02-14",
+      "lastUpdate": "2026-07-06",
+      "inNigeria": true,
+      "url": "https://clinicaltrials.gov/study/NCT07419373"
+    },
+    {
+      "id": "NCT03889106",
+      "title": "Cardiovascular Function and Ribavirin Pharmacokinetics and Pharmacodynamics in Patients With Lassa Fever",
+      "status": "TERMINATED",
+      "whyStopped": "insufficient amount of participants",
+      "phases": [],
+      "started": "2019-03-01",
+      "lastUpdate": "2022-07-06",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT03889106"
+    }
+  ]
+}

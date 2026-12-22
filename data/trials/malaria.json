@@ -1,0 +1,143 @@
+{
+  "checked": "2026-12-22",
+  "total": 1497,
+  "running": 129,
+  "completed": 1112,
+  "stopped": 107,
+  "inNigeria": 30,
+  "latestRunning": [
+    {
+      "id": "NCT07835321",
+      "title": "Tafenoquine Drug Levels in Small Children",
+      "status": "NOT_YET_RECRUITING",
+      "whyStopped": null,
+      "phases": [
+        "PHASE2"
+      ],
+      "started": "2027-05-01",
+      "lastUpdate": "2026-12-22",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT07835321"
+    },
+    {
+      "id": "NCT04009343",
+      "title": "Pharmacokinetics and Pharmacodynamics of the Gametocytocidal and Post-treatment Chemoprotective Effects of Antimalarials",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "whyStopped": null,
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "started": "2019-06-19",
+      "lastUpdate": "2026-12-21",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT04009343"
+    },
+    {
+      "id": "NCT05750628",
+      "title": "Platform Study to Evaluate the Efficacy and Safety of Anti-malarial Agents in Participants With Uncomplicated Plasmodium Falciparum Malaria",
+      "status": "RECRUITING",
+      "whyStopped": null,
+      "phases": [
+        "PHASE2"
+      ],
+      "started": "2024-01-23",
+      "lastUpdate": "2026-12-21",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT05750628"
+    },
+    {
+      "id": "NCT05071079",
+      "title": "A Controlled Human Vivax Malaria Infection Study Through Inoculation of Infected Erythrocytes",
+      "status": "RECRUITING",
+      "whyStopped": null,
+      "phases": [
+        "NA"
+      ],
+      "started": "2022-05-23",
+      "lastUpdate": "2026-12-21",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT05071079"
+    },
+    {
+      "id": "NCT05951595",
+      "title": "A Study to Find Out if a Combination of 3 Medicines for the Treatment of Malaria Works as Well and is as Safe and Tolerable as Combinations of 2 Medicines",
+      "status": "RECRUITING",
+      "whyStopped": null,
+      "phases": [
+        "PHASE3"
+      ],
+      "started": "2025-09-11",
+      "lastUpdate": "2026-12-21",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT05951595"
+    }
+  ],
+  "latestStopped": [
+    {
+      "id": "NCT05652504",
+      "title": "Safety Evaluation of PfSPZ Vaccine in Pregnant Women in Mali (MalVIP1)",
+      "status": "WITHDRAWN",
+      "whyStopped": "Sponsor discontinued development of the investigational vaccine for this protocol and shifted to an alternative investigational product.",
+      "phases": [
+        "PHASE1"
+      ],
+      "started": "2026-09-14",
+      "lastUpdate": "2026-09-16",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT05652504"
+    },
+    {
+      "id": "NCT07124156",
+      "title": "A Challenge Study to Assess the Blood-stage Efficacy of Full-length SUM-101 Malaria Vaccine Candidate",
+      "status": "WITHDRAWN",
+      "whyStopped": "Not enough resources",
+      "phases": [
+        "PHASE1"
+      ],
+      "started": "2026-03-20",
+      "lastUpdate": "2026-09-11",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT07124156"
+    },
+    {
+      "id": "NCT05400746",
+      "title": "A Study of the Plasmodium Falciparum Malaria Vaccine Candidate Pfs48/45 in Matrix-M Adjuvant in the UK",
+      "status": "TERMINATED",
+      "whyStopped": "Significant delays in vaccine adjuvant supply due to an out of specification within the context of the grant timeline. Limited safety and immunological data could be accrued from incomplete regimens.",
+      "phases": [
+        "EARLY_PHASE1"
+      ],
+      "started": "2022-11-02",
+      "lastUpdate": "2026-08-07",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT05400746"
+    },
+    {
+      "id": "NCT04416945",
+      "title": "Targeting High Risk Populations With Enhanced Reactive Case Detection in Southern Lao Peoples Democratic Republic",
+      "status": "WITHDRAWN",
+      "whyStopped": "Did not reach enrollment requirements of clinical trial due to Covid-19 pandemic restrictions",
+      "phases": [
+        "NA"
+      ],
+      "started": "2020-09-20",
+      "lastUpdate": "2026-04-29",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT04416945"
+    },
+    {
+      "id": "NCT07208760",
+      "title": "L9LS-R21 Interaction",
+      "status": "WITHDRAWN",
+      "whyStopped": "After careful review of R21 interaction data that recently became available from a previous L9LS infant study, the study team has made the decision to not move forward with this protocol.",
+      "phases": [
+        "PHASE2"
+      ],
+      "started": "2026-03",
+      "lastUpdate": "2026-04-09",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT07208760"
+    }
+  ]
+}

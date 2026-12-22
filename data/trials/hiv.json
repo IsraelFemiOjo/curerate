@@ -1,0 +1,143 @@
+{
+  "checked": "2026-12-22",
+  "total": 10228,
+  "running": 1193,
+  "completed": 7379,
+  "stopped": 734,
+  "inNigeria": 59,
+  "latestRunning": [
+    {
+      "id": "NCT06790342",
+      "title": "Optimizing Treatment of Co-occurring Smoking and Unhealthy Alcohol Use Among PWH in Nairobi, Kenya",
+      "status": "RECRUITING",
+      "whyStopped": null,
+      "phases": [
+        "PHASE3"
+      ],
+      "started": "2026-09-30",
+      "lastUpdate": "2026-12-22",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT06790342"
+    },
+    {
+      "id": "NCT04375800",
+      "title": "Doravirine (DOR) in Human Immunodeficiency Virus (HIV)-Infected Children Aged 4 Weeks to <12 Years and <45 kg (MK-1439-066)",
+      "status": "RECRUITING",
+      "whyStopped": null,
+      "phases": [
+        "PHASE2"
+      ],
+      "started": "2021-02-03",
+      "lastUpdate": "2026-12-22",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT04375800"
+    },
+    {
+      "id": "NCT05652478",
+      "title": "Early Metabolic Effects of Antiretroviral Drugs in Healthy volUnteers: a Phase 2 Randomized Study",
+      "status": "RECRUITING",
+      "whyStopped": null,
+      "phases": [
+        "PHASE2"
+      ],
+      "started": "2026-09-24",
+      "lastUpdate": "2026-12-22",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT05652478"
+    },
+    {
+      "id": "NCT07266831",
+      "title": "A Clinical Study of Islatravir and Ulonivirine for People With HIV-1 Who Have Not Been Treated Before (MK-8591B-062)",
+      "status": "RECRUITING",
+      "whyStopped": null,
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "started": "2025-12-18",
+      "lastUpdate": "2026-12-22",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT07266831"
+    },
+    {
+      "id": "NCT06819176",
+      "title": "Lenacapavir Intensification to Disrupt HIV Reservoirs in Virologically Suppressed People With HIV Receiving Antiretroviral Therapy",
+      "status": "RECRUITING",
+      "whyStopped": null,
+      "phases": [
+        "PHASE1"
+      ],
+      "started": "2026-01-20",
+      "lastUpdate": "2026-12-22",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT06819176"
+    }
+  ],
+  "latestStopped": [
+    {
+      "id": "NCT07439562",
+      "title": "Choice-Based Support for Adults Starting or Restarting Antiretroviral Therapy in Cape Town, South Africa",
+      "status": "TERMINATED",
+      "whyStopped": "Recruitment was slower than anticipated. We closed enrolment in May 2026 so that all enrolled participants could complete four months of follow-up and outcomes could be ascertained within the funded study period.",
+      "phases": [
+        "NA"
+      ],
+      "started": "2026-03-02",
+      "lastUpdate": "2026-12-18",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT07439562"
+    },
+    {
+      "id": "NCT06031272",
+      "title": "Pausing Antiretroviral Treatment Under Structured Evaluation",
+      "status": "TERMINATED",
+      "whyStopped": "Study accrual closed early after Study Monitoring Committee review of unblinded viral load data. Participants who were enrolled continued follow-up as defined in the protocol.",
+      "phases": [
+        "PHASE1"
+      ],
+      "started": "2024-05-28",
+      "lastUpdate": "2026-12-16",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT06031272"
+    },
+    {
+      "id": "NCT05459077",
+      "title": "Addressing Barriers to Anti-hypertensive Medication Adherence Among PLWH Who Have Achieved Viral Suppression",
+      "status": "WITHDRAWN",
+      "whyStopped": "The study was withdrawn before enrollment because key components of the intervention had been incorporated into routine clinical practice through existing initiatives, making the planned feasibility study no longer scientifically necessary.",
+      "phases": [
+        "NA"
+      ],
+      "started": "2026-12-03",
+      "lastUpdate": "2026-12-07",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT05459077"
+    },
+    {
+      "id": "NCT06585891",
+      "title": "Study of a Human Bispecific Antibody VRC-HIVMAB0121-00-AB (CAP256J3LS) Administered Intravenously or Subcutaneously to Healthy Adults",
+      "status": "TERMINATED",
+      "whyStopped": "The study was terminated early due to a Grade 3 unsolicited adverse event in a Group 3 participant.",
+      "phases": [
+        "PHASE1"
+      ],
+      "started": "2024-10-07",
+      "lastUpdate": "2026-12-01",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT06585891"
+    },
+    {
+      "id": "NCT06705478",
+      "title": "Pramipexole Versus Escitalopram to Treat Major Depressive Disorder (MDD) and Comorbid MDD With Mild Neurocognitive Disorder (MND) in Persons With HIV",
+      "status": "SUSPENDED",
+      "whyStopped": "Temporarily Closed (Paused) to Accrual",
+      "phases": [
+        "PHASE2"
+      ],
+      "started": "2026-04-23",
+      "lastUpdate": "2026-11-27",
+      "inNigeria": false,
+      "url": "https://clinicaltrials.gov/study/NCT06705478"
+    }
+  ]
+}

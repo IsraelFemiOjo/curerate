@@ -11,6 +11,15 @@ async function getTrials(slug) {
   }
 }
 
+// Same idea for the research papers the PubMed script saved.
+async function getPapers(slug) {
+  try {
+    return JSON.parse(await readFile(`data/papers/${slug}.json`, 'utf8'));
+  } catch {
+    return null;
+  }
+}
+
 // Turns RECRUITING into "Recruiting" and PHASE2 into "Phase 2".
 const nice = (s) => s.charAt(0) + s.slice(1).toLowerCase().replaceAll('_', ' ');
 const phase = (p) => p.replace('PHASE', 'Phase ').replace('EARLY_', 'Early ').replace('NA', 'No phase');
@@ -33,6 +42,7 @@ export default async function ConditionPage({ params }) {
   const { slug } = await params;
   const c = getCondition(slug);
   const trials = await getTrials(slug);
+  const papers = await getPapers(slug);
 
   // Conditions we haven't researched yet get a short holding page.
   if (!c.summary) {
@@ -182,9 +192,45 @@ export default async function ConditionPage({ params }) {
               </li>
             ))}
           </ul>
+
+          {/* Newest papers from PubMed, refreshed daily */}
+          {papers && (
+            <>
+              <h3 className="subhead">Newest papers</h3>
+              <p className="quiet">
+                {papers.lastYear.toLocaleString()} papers published in the last year,{' '}
+                {papers.lastYearNigeria.toLocaleString()} of them mention Nigeria. From PubMed,
+                last checked {papers.checked}.
+              </p>
+              <ul className="trial-list">
+                {papers.latest.map((p) => (
+                  <li key={p.id}>
+                    <a href={p.url}>{p.title}</a>
+                    <div className="quiet">
+                      {p.journal} · {p.date}
+                    </div>
+                  </li>
+                ))}
+              </ul>
+              {papers.latestNigeria.length > 0 && (
+                <>
+                  <h3 className="subhead">Newest papers from Nigeria</h3>
+              <ul className="trial-list">
+                {papers.latestNigeria.map((p) => (
+                  <li key={p.id}>
+                    <a href={p.url}>{p.title}</a>
+                    <div className="quiet">
+                      {p.journal} · {p.date}
+                    </div>
+                  </li>
+                ))}
+              </ul>
+                </>
+              )}
+            </>
+          )}
         </div>
       </section>
-
     </>
   );
 }

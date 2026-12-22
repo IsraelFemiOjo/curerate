@@ -28,11 +28,13 @@ jobs:
           node-version: 22
       - name: Fetch trials from ClinicalTrials.gov
         run: node scripts/fetch-trials.mjs
+      - name: Fetch papers from PubMed
+        run: node scripts/fetch-papers.mjs
       - name: Save the data if it changed
         run: |
           git config user.name "CureRate bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/trials
+          git add data/trials data/papers
           git diff --cached --quiet || (git commit -m "Update trial data" && git push)
 
   deploy:

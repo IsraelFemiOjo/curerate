@@ -8,7 +8,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "fetch-trials": "node scripts/fetch-trials.mjs"
+    "fetch-trials": "node scripts/fetch-trials.mjs",
+    "fetch-papers": "node scripts/fetch-papers.mjs"
   },
   "dependencies": {
     "next": "16.5.3",

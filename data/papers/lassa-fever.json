@@ -1,0 +1,79 @@
+{
+  "checked": "2026-12-22",
+  "lastYear": 134,
+  "lastYearNigeria": 53,
+  "latest": [
+    {
+      "id": "42913160",
+      "title": "Lassa fever prediction using data from Nigeria's national surveillance registry.",
+      "journal": "Computational biology and chemistry",
+      "date": "2027 Feb",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42913160/"
+    },
+    {
+      "id": "43212643",
+      "title": "Conducting clinical trials during emerging infectious disease outbreaks in Africa: integrating methodological, ethical, regulatory, and operational perspectives.",
+      "journal": "Tropical diseases, travel medicine and vaccines",
+      "date": "2026 Dec 18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212643/"
+    },
+    {
+      "id": "43204957",
+      "title": "Reverse-genetics rescue of the reassortant Lassa virus vaccine ML29 enables a stable multivalent vaccine platform.",
+      "journal": "Vaccine",
+      "date": "2026 Dec 17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204957/"
+    },
+    {
+      "id": "43204608",
+      "title": "Burden of snakebite envenoming in northern Benin: A retrospective cross-sectional study in the Tchaourou district.",
+      "journal": "PLoS neglected tropical diseases",
+      "date": "2026 Dec 17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204608/"
+    },
+    {
+      "id": "43202891",
+      "title": "Evaluation of Triton X-100 for inactivation of hemorrhagic fever viruses in thick smears for malaria diagnosis.",
+      "journal": "Journal of clinical microbiology",
+      "date": "2026 Dec 17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43202891/"
+    }
+  ],
+  "latestNigeria": [
+    {
+      "id": "42913160",
+      "title": "Lassa fever prediction using data from Nigeria's national surveillance registry.",
+      "journal": "Computational biology and chemistry",
+      "date": "2027 Feb",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42913160/"
+    },
+    {
+      "id": "43212643",
+      "title": "Conducting clinical trials during emerging infectious disease outbreaks in Africa: integrating methodological, ethical, regulatory, and operational perspectives.",
+      "journal": "Tropical diseases, travel medicine and vaccines",
+      "date": "2026 Dec 18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212643/"
+    },
+    {
+      "id": "43171356",
+      "title": "Implementing ultrasound-guided minimally invasive tissue sampling in a Lassa fever isolation ward in Nigeria: Technical, logistical, ethical, and biosafety considerations.",
+      "journal": "PLoS neglected tropical diseases",
+      "date": "2026 Dec",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171356/"
+    },
+    {
+      "id": "43025705",
+      "title": "Mathematical modelling of optimal control interventions and budget preparedness against Lassa fever in Kwara State, Nigeria.",
+      "journal": "Virus research",
+      "date": "2026 Dec",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43025705/"
+    },
+    {
+      "id": "42060538",
+      "title": "Evaluation of candidate reference materials for the harmonization of Lassa fever serology.",
+      "journal": "Emerging microbes & infections",
+      "date": "2026 Dec",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42060538/"
+    }
+  ]
+}

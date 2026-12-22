@@ -55,7 +55,9 @@ async function details(ids) {
       // epubdate is when the paper went online; pubdate can be a future print issue.
       date: p.epubdate || p.pubdate,
       url: `https://pubmed.ncbi.nlm.nih.gov/${p.uid}/`,
-    }));
+    }))
+    // Newest first. Date.parse reads text like "2026 Nov 5" into a number we can compare.
+    .sort((a, b) => (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0));
 }
 
 // Step 3: for every condition, get the newest papers worldwide and the newest from Nigeria.

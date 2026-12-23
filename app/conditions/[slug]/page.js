@@ -1,28 +1,7 @@
 import { conditions, getCondition } from '@/data/conditions';
 import StatusChip from '@/components/StatusChip';
-import { readFile } from 'node:fs/promises';
-
-// Reads the trial summary the daily script saved. Returns null if there isn't one yet.
-async function getTrials(slug) {
-  try {
-    return JSON.parse(await readFile(`data/trials/${slug}.json`, 'utf8'));
-  } catch {
-    return null;
-  }
-}
-
-// Same idea for the research papers the PubMed script saved.
-async function getPapers(slug) {
-  try {
-    return JSON.parse(await readFile(`data/papers/${slug}.json`, 'utf8'));
-  } catch {
-    return null;
-  }
-}
-
-// Turns RECRUITING into "Recruiting" and PHASE2 into "Phase 2".
-const nice = (s) => s.charAt(0) + s.slice(1).toLowerCase().replaceAll('_', ' ');
-const phase = (p) => p.replace('PHASE', 'Phase ').replace('EARLY_', 'Early ').replace('NA', 'No phase');
+import Link from 'next/link';
+import { getTrials, getPapers, longDate } from '@/lib/research';
 
 // [slug] in the folder name means one template makes a page per condition:
 // /conditions/sickle-cell, /conditions/malaria, and so on.
@@ -54,9 +33,8 @@ export default async function ConditionPage({ params }) {
           <p className="quiet">This page is not ready yet.</p>
           {trials && (
             <p>
-              {trials.total.toLocaleString()} clinical trials registered,{' '}
-              {trials.running.toLocaleString()} running now. From ClinicalTrials.gov, last
-              checked {trials.checked}.
+              {trials.running.toLocaleString()} studies on {c.name.toLowerCase()} are running
+              now. <Link href={`/conditions/${c.slug}/research`}>See the studies</Link>
             </p>
           )}
         </div>
@@ -117,70 +95,21 @@ export default async function ConditionPage({ params }) {
         </div>
       </section>
 
-      {/* 5. Live trial data from ClinicalTrials.gov, refreshed daily */}
-      {trials && (
-        <section className="section">
-          <div className="container">
-            <h2>Clinical trials</h2>
-            <p className="quiet">
-              From ClinicalTrials.gov. Last checked {trials.checked}.
-            </p>
-            <div className="grid">
-              <div className="card">
-                <div className="figure-value">{trials.total.toLocaleString()}</div>
-                <p>Trials registered</p>
-              </div>
-              <div className="card">
-                <div className="figure-value">{trials.running.toLocaleString()}</div>
-                <p>Running now</p>
-              </div>
-              <div className="card">
-                <div className="figure-value">{trials.stopped.toLocaleString()}</div>
-                <p>Stopped early</p>
-              </div>
-              <div className="card">
-                <div className="figure-value">{trials.inNigeria.toLocaleString()}</div>
-                <p>With a site in Nigeria</p>
-              </div>
-            </div>
-
-            <h3 className="subhead">Recently updated trials</h3>
-            <ul className="trial-list">
-              {trials.latestRunning.map((t) => (
-                <li key={t.id}>
-                  <a href={t.url}>{t.title}</a>
-                  <div className="quiet">
-                    {nice(t.status)}
-                    {t.phases.length > 0 && ` · ${t.phases.map(phase).join(', ')}`}
-                    {t.lastUpdate && ` · Updated ${t.lastUpdate}`}
-                  </div>
-                </li>
-              ))}
-            </ul>
-
-            {trials.latestStopped.length > 0 && (
-              <>
-                <h3 className="subhead">Trials that stopped, and why</h3>
-                <ul className="trial-list">
-                  {trials.latestStopped.map((t) => (
-                    <li key={t.id}>
-                      <a href={t.url}>{t.title}</a>
-                      <div className="quiet">
-                        {nice(t.status)}: {t.whyStopped}
-                      </div>
-                    </li>
-                  ))}
-                </ul>
-              </>
-            )}
-          </div>
-        </section>
-      )}
-
-      {/* 5. Research trail */}
+      {/* 5. Research: plain sentences here, full lists on the research page */}
       <section className="section">
         <div className="container">
           <h2>Research</h2>
+          {trials && (
+            <p>
+              {trials.running.toLocaleString()} studies on {c.name.toLowerCase()} are running
+              now. Over the years, {trials.inNigeria.toLocaleString()} studies have included a
+              site in Nigeria.
+            </p>
+          )}
+          {papers && (
+            <p>Researchers published {papers.lastYear.toLocaleString()} papers on it in the past year.</p>
+          )}
+
           <ul className="timeline">
             {c.research.map((r) => (
               <li key={r.title}>
@@ -193,41 +122,13 @@ export default async function ConditionPage({ params }) {
             ))}
           </ul>
 
-          {/* Newest papers from PubMed, refreshed daily */}
-          {papers && (
-            <>
-              <h3 className="subhead">Newest papers</h3>
-              <p className="quiet">
-                {papers.lastYear.toLocaleString()} papers published in the last year,{' '}
-                {papers.lastYearNigeria.toLocaleString()} of them mention Nigeria. From PubMed,
-                last checked {papers.checked}.
-              </p>
-              <ul className="trial-list">
-                {papers.latest.map((p) => (
-                  <li key={p.id}>
-                    <a href={p.url}>{p.title}</a>
-                    <div className="quiet">
-                      {p.journal} · {p.date}
-                    </div>
-                  </li>
-                ))}
-              </ul>
-              {papers.latestNigeria.length > 0 && (
-                <>
-                  <h3 className="subhead">Newest papers from Nigeria</h3>
-              <ul className="trial-list">
-                {papers.latestNigeria.map((p) => (
-                  <li key={p.id}>
-                    <a href={p.url}>{p.title}</a>
-                    <div className="quiet">
-                      {p.journal} · {p.date}
-                    </div>
-                  </li>
-                ))}
-              </ul>
-                </>
-              )}
-            </>
+          <p>
+            <Link href={`/conditions/${c.slug}/research`}>See the studies and papers</Link>
+          </p>
+          {trials && (
+            <p className="quiet">
+              Figures from ClinicalTrials.gov and PubMed, checked {longDate(trials.checked)}.
+            </p>
           )}
         </div>
       </section>

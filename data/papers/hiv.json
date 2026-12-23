@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-22",
-  "lastYear": 16980,
+  "checked": "2026-12-23",
+  "lastYear": 17001,
   "lastYearNigeria": 456,
   "latest": [
     {
@@ -18,13 +18,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43204586/"
     },
     {
-      "id": "43146058",
-      "title": "\"I Thought My Life was Over, Until I Met Others Like Me\": The Role of Family, Friends and OTZ Support Group in Rebuilding Coping Resilience and Self-Acceptance Among Adolescents Living with HIV in Ibadan, Nigeria.",
-      "journal": "Journal of child & adolescent trauma",
-      "date": "2026 Dec 5",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43146058/"
-    },
-    {
       "id": "42936478",
       "title": "Fast-MAS solid-state NMR of efavirenz: Insights into spectral assignments and molecular asymmetry.",
       "journal": "Magnetic resonance letters",
@@ -37,15 +30,22 @@
       "journal": "Virulence",
       "date": "2026 Oct 5",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42834659/"
+    },
+    {
+      "id": "43228523",
+      "title": "Miliary tuberculosis complicated by acute respiratory distress syndrome: A deadly combination or a mismanaged entity? A case series from a tertiary care centre in India.",
+      "journal": "The Indian journal of tuberculosis",
+      "date": "2026 Jul 30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228523/"
     }
   ],
   "latestNigeria": [
     {
-      "id": "43222147",
-      "title": "Preferences for Anal Cancer Screening Among Older Sexual Minority Men in Nigeria: A Discrete Choice Experiment.",
-      "journal": "Archives of sexual behavior",
-      "date": "2026 Dec 21",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43222147/"
+      "id": "42855303",
+      "title": "Lung function trajectories after pulmonary tuberculosis in children and adolescents: a prospective cohort study.",
+      "journal": "Thorax",
+      "date": "2026 Dec 22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42855303/"
     },
     {
       "id": "43201239",

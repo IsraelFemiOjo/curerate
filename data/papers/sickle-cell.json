@@ -1,7 +1,7 @@
 {
-  "checked": "2026-12-23",
-  "lastYear": 2032,
-  "lastYearNigeria": 100,
+  "checked": "2026-12-24",
+  "lastYear": 2027,
+  "lastYearNigeria": 53,
   "latest": [
     {
       "id": "42988273",
@@ -18,34 +18,34 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42982107/"
     },
     {
+      "id": "42913862",
+      "title": "Response to \"Hydroxyurea and sickle cell retinopathy: Why association should not be interpreted as prevention\".",
+      "journal": "Survey of ophthalmology",
+      "date": "2026 Oct 22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42913862/"
+    },
+    {
+      "id": "42906864",
+      "title": "Hydroxyurea and sickle cell retinopathy: Why association should not be interpreted as prevention.",
+      "journal": "Survey of ophthalmology",
+      "date": "2026 Oct 21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42906864/"
+    },
+    {
       "id": "42880434",
       "title": "Impact of temperature on hemoglobin stability in dried blood spots for newborn screening for sickle cell disease.",
       "journal": "Clinica chimica acta; international journal of clinical chemistry",
       "date": "2026 Oct 15",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42880434/"
-    },
-    {
-      "id": "42790012",
-      "title": "Opto-biochemical point-of-care device for last-mile sickle cell anemia diagnosis.",
-      "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
-      "date": "2026 Sep 23",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42790012/"
-    },
-    {
-      "id": "42551705",
-      "title": "The utilization of multiplex PCR with fragment analysis for carrier screening of spinal muscular atrophy.",
-      "journal": "Clinica chimica acta; international journal of clinical chemistry",
-      "date": "2026 Aug 4",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42551705/"
     }
   ],
   "latestNigeria": [
     {
-      "id": "43172227",
-      "title": "Etavopivat for adolescents and adults with sickle cell disease (HIBISCUS): results of the phase 2 part of a randomised, double-blind, placebo-controlled phase 2/3 study.",
-      "journal": "The Lancet. Haematology",
-      "date": "2026 Dec 11",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43172227/"
+      "id": "43212311",
+      "title": "PCR-based surveillance of Plasmodium falciparum sickle-associated polymorphisms in Sub-Saharan Africa.",
+      "journal": "Communications medicine",
+      "date": "2026 Dec 18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212311/"
     },
     {
       "id": "43171532",
@@ -55,13 +55,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43171532/"
     },
     {
-      "id": "43182481",
-      "title": "Underrepresented and Underutilized: A Review of African Ophthalmic Datasets for Oculomics and Retinal Prediction of Systemic Disease.",
-      "journal": "Clinical ophthalmology (Auckland, N.Z.)",
-      "date": "2026 Dec 9",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43182481/"
-    },
-    {
       "id": "43159556",
       "title": "Social and behaviour change communication for rare diseases in LMICs: insights from sickle cell disease in Nigeria.",
       "journal": "Journal of communication in healthcare",
@@ -69,11 +62,18 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43159556/"
     },
     {
-      "id": "43119245",
-      "title": "NUTRITION AND DIETARY INTERVENTIONS IN SICKLE CELL DISEASE MANAGEMENT: A SYSTEMATIC REVIEW.",
-      "journal": "The American journal of the medical sciences",
-      "date": "2026 Dec 1",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43119245/"
+      "id": "42366169",
+      "title": "Establishing an Apheresis Medicine Program in a Resource-Constrained Setting: A 5-Year Experience From Lagos, Nigeria.",
+      "journal": "Therapeutic apheresis and dialysis : official peer-reviewed journal of the International Society for Apheresis, the Japanese Society for Apheresis, the Japanese Society for Dialysis Therapy",
+      "date": "2026 Jun 28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42366169/"
+    },
+    {
+      "id": "42331679",
+      "title": "SCD Medications Use and Pain Events Among SCD Patients in a Nigerian Hospital.",
+      "journal": "Pain management nursing : official journal of the American Society of Pain Management Nurses",
+      "date": "2026 Jun 23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42331679/"
     }
   ]
 }

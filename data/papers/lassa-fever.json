@@ -1,7 +1,7 @@
 {
-  "checked": "2026-12-23",
-  "lastYear": 134,
-  "lastYearNigeria": 53,
+  "checked": "2026-12-24",
+  "lastYear": 103,
+  "lastYearNigeria": 42,
   "latest": [
     {
       "id": "43212643",
@@ -25,11 +25,11 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43204608/"
     },
     {
-      "id": "43202891",
-      "title": "Evaluation of Triton X-100 for inactivation of hemorrhagic fever viruses in thick smears for malaria diagnosis.",
-      "journal": "Journal of clinical microbiology",
-      "date": "2026 Dec 17",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43202891/"
+      "id": "43171356",
+      "title": "Implementing ultrasound-guided minimally invasive tissue sampling in a Lassa fever isolation ward in Nigeria: Technical, logistical, ethical, and biosafety considerations.",
+      "journal": "PLoS neglected tropical diseases",
+      "date": "2026 Dec 11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171356/"
     },
     {
       "id": "42913160",
@@ -41,18 +41,25 @@
   ],
   "latestNigeria": [
     {
-      "id": "43212643",
-      "title": "Conducting clinical trials during emerging infectious disease outbreaks in Africa: integrating methodological, ethical, regulatory, and operational perspectives.",
-      "journal": "Tropical diseases, travel medicine and vaccines",
-      "date": "2026 Dec 18",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43212643/"
-    },
-    {
       "id": "43171356",
       "title": "Implementing ultrasound-guided minimally invasive tissue sampling in a Lassa fever isolation ward in Nigeria: Technical, logistical, ethical, and biosafety considerations.",
       "journal": "PLoS neglected tropical diseases",
       "date": "2026 Dec 11",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43171356/"
+    },
+    {
+      "id": "42781794",
+      "title": "Diagnostics for Hemorrhagic Fever Viruses: Lassa Fever as an Example.",
+      "journal": "ACS sensors",
+      "date": "2026 Nov 27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42781794/"
+    },
+    {
+      "id": "43038283",
+      "title": "Evaluation of Lassa fever surveillance system in Edo State, Nigeria (2024-2025).",
+      "journal": "PloS one",
+      "date": "2026 Nov 16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43038283/"
     },
     {
       "id": "43025705",
@@ -67,13 +74,6 @@
       "journal": "Computational biology and chemistry",
       "date": "2026 Oct 21",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42913160/"
-    },
-    {
-      "id": "42060538",
-      "title": "Evaluation of candidate reference materials for the harmonization of Lassa fever serology.",
-      "journal": "Emerging microbes & infections",
-      "date": "2026 Apr 30",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42060538/"
     }
   ]
 }

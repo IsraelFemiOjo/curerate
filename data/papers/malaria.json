@@ -1,7 +1,7 @@
 {
-  "checked": "2026-12-23",
-  "lastYear": 4809,
-  "lastYearNigeria": 321,
+  "checked": "2026-12-24",
+  "lastYear": 4293,
+  "lastYearNigeria": 168,
   "latest": [
     {
       "id": "43214876",
@@ -9,13 +9,6 @@
       "journal": "Infectious Disease Modelling",
       "date": "2026 Dec 5",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43214876/"
-    },
-    {
-      "id": "42901268",
-      "title": "Molecular survey of zoonotic protozoa in free-ranging marmosets (Callithrix penicillata) from Central Brazil: implications for One Health surveillance.",
-      "journal": "Parasitology international",
-      "date": "2026 Oct 21",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42901268/"
     },
     {
       "id": "42805402",
@@ -37,6 +30,13 @@
       "journal": "Parasitology international",
       "date": "2026 Sep 11",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42727755/"
+    },
+    {
+      "id": "42780481",
+      "title": "Dynamics modelling and control strategies of malaria transmission interruption by antimalarial-treated nets.",
+      "journal": "Infectious Disease Modelling",
+      "date": "2026 Sep 10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42780481/"
     }
   ],
   "latestNigeria": [

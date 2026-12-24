@@ -1,8 +1,15 @@
 {
-  "checked": "2026-12-23",
-  "lastYear": 37539,
-  "lastYearNigeria": 282,
+  "checked": "2026-12-24",
+  "lastYear": 31063,
+  "lastYearNigeria": 124,
   "latest": [
+    {
+      "id": "43230999",
+      "title": "Comorbidity patterns and outpatient healthcare utilization and expenditure in patients with dementia: an 11-year retrospective cohort study using association rule mining and regression analysis.",
+      "journal": "Journal of medical economics",
+      "date": "2026 Dec 23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230999/"
+    },
     {
       "id": "43109574",
       "title": "SBA panel for pre-echocardiographic screening of pulmonary hypertension in non-dialysis end-stage renal disease patients: a retrospective study.",
@@ -30,36 +37,36 @@
       "journal": "The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians",
       "date": "2026 Nov 23",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43070332/"
-    },
-    {
-      "id": "42886340",
-      "title": "Hemodynamic effects of ventilating or not, during cardiopulmonary bypass in a porcine model.",
-      "journal": "Scandinavian cardiovascular journal : SCJ",
-      "date": "2026 Oct 29",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42886340/"
     }
   ],
   "latestNigeria": [
     {
-      "id": "43148590",
-      "title": "Global, regional, and national burden of low back pain in 204 countries and territories, 1990-2023, and its attributable risk factors: a systematic analysis for the Global Burden of Disease Study 2023.",
-      "journal": "The Lancet. Rheumatology",
-      "date": "2026 Dec 7",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43148590/"
+      "id": "43210832",
+      "title": "Socio-demographic and lifestyle determinants of self-reported screening for hypertension and diabetes, and subsequent disease management among Nigerian Men.",
+      "journal": "PLOS global public health",
+      "date": "2026 Dec 18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210832/"
     },
     {
-      "id": "43094981",
-      "title": "Multimorbidity Guidelines in Low- and Lower-Middle-Income Countries: A Scoping Review.",
-      "journal": "Clinical and public health guidelines",
-      "date": "2026 Nov 24",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43094981/"
+      "id": "43159416",
+      "title": "Postpartum bleeding and shock in women giving birth with severe anaemia.",
+      "journal": "PloS one",
+      "date": "2026 Dec 9",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159416/"
     },
     {
-      "id": "43057596",
-      "title": "Dose-adjustable amlodipine tablets engineered by semi-solid extrusion 3D printing at room temperature for point-of-care applications.",
-      "journal": "International journal of pharmaceutics",
-      "date": "2026 Nov 19",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43057596/"
+      "id": "43171095",
+      "title": "Hypertension Management Among People Living With HIV: A Stepped-Wedge Cluster Randomized Clinical Trial.",
+      "journal": "JAMA network open",
+      "date": "2026 Dec 1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171095/"
+    },
+    {
+      "id": "43189681",
+      "title": "Stroke in Nigeria: burden, biology, barriers, and a blueprint for progress.",
+      "journal": "Frontiers in stroke",
+      "date": "2026 Nov 30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189681/"
     },
     {
       "id": "42988029",
@@ -67,13 +74,6 @@
       "journal": "Current problems in cardiology",
       "date": "2026 Nov 5",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42988029/"
-    },
-    {
-      "id": "43163890",
-      "title": "A Scoping Review of Rare Kidney Disease Epidemiology.",
-      "journal": "Kidney international reports",
-      "date": "2026 Oct 28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43163890/"
     }
   ]
 }

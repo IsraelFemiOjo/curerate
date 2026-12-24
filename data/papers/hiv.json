@@ -1,7 +1,7 @@
 {
-  "checked": "2026-12-23",
-  "lastYear": 17001,
-  "lastYearNigeria": 456,
+  "checked": "2026-12-24",
+  "lastYear": 15546,
+  "lastYearNigeria": 258,
   "latest": [
     {
       "id": "43212758",
@@ -41,18 +41,25 @@
   ],
   "latestNigeria": [
     {
-      "id": "42855303",
-      "title": "Lung function trajectories after pulmonary tuberculosis in children and adolescents: a prospective cohort study.",
-      "journal": "Thorax",
-      "date": "2026 Dec 22",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42855303/"
+      "id": "43222147",
+      "title": "Preferences for Anal Cancer Screening Among Older Sexual Minority Men in Nigeria: A Discrete Choice Experiment.",
+      "journal": "Archives of sexual behavior",
+      "date": "2026 Dec 21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222147/"
     },
     {
-      "id": "43201239",
-      "title": "Structure-based modeling of carbamoyl pyridones identifies a multitarget lead against HIV-1 integrase and breast cancer targets.",
-      "journal": "In silico pharmacology",
-      "date": "2026 Dec 15",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43201239/"
+      "id": "43210796",
+      "title": "Depressive symptoms and coping strategies among people living with HIV in Northwestern Nigeria: A multicentre cross-sectional study.",
+      "journal": "PLOS global public health",
+      "date": "2026 Dec 18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210796/"
+    },
+    {
+      "id": "43225624",
+      "title": "Quality of Intrapartum and Immediate Postpartum Care in Conflict-Affected Settings: A Direct Observation Study in Selected Health Facilities in South Kivu, Democratic Republic of the Congo, and Yobe State, Nigeria.",
+      "journal": "International journal of women's health",
+      "date": "2026 Dec 17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225624/"
     },
     {
       "id": "43146058",
@@ -67,13 +74,6 @@
       "journal": "Diagnostic microbiology and infectious disease",
       "date": "2026 Oct 26",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42966286/"
-    },
-    {
-      "id": "42267692",
-      "title": "Stakeholder perspectives on adolescent sexual and reproductive health and rights in Malawi: Barriers, incentives, and opportunities for reform.",
-      "journal": "Global public health",
-      "date": "2026 Jun 10",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42267692/"
     }
   ]
 }

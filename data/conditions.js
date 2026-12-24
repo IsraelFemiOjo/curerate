@@ -12,7 +12,7 @@ export const conditions = [
     summary:
       'Sickle cell disease is an inherited condition that affects red blood cells. A child is born with it when both parents pass on the sickle cell gene. It can cause pain, infections and damage to organs.',
     statusNote:
-      'Most people with sickle cell disease manage it as a lifelong condition with medicine and regular care. A bone marrow transplant (new blood-making cells from a matching donor) can cure it, but it needs a matching donor. In December 2023, the United States approved two gene therapies for people aged 12 and over who have repeated pain crises.',
+      'Most people with sickle cell disease have it for life. They keep it under control with medicine and regular care. A bone marrow transplant can cure it. This gives the person new blood-making cells from a donor whose cells match theirs. In December 2023, the United States approved 2 gene therapies. They are for people aged 12 and over who keep having pain crises.',
     statusSource: {
       label: 'FDA, December 2023',
       url: 'https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease',
@@ -42,7 +42,7 @@ export const conditions = [
     ],
     urgent: {
       intro:
-        'Call 112 or go to the nearest hospital emergency department straight away if someone with sickle cell disease has:',
+        'Call 112 or go to the nearest hospital now if someone with sickle cell disease has:',
       signs: [
         'severe pain, trouble breathing or is being sick',
         'a high temperature',
@@ -71,7 +71,7 @@ export const conditions = [
       },
       {
         heading: 'Living with sickle cell disease',
-        text: 'It affects people differently. Some have less pain or fewer crises than others, and between crises many people feel well. Regular check-ups matter because the condition raises the risk of stroke, eye problems and damage to the lungs, heart and kidneys.',
+        text: 'It affects people in different ways. Some have less pain or fewer crises than others. Between crises, many people feel well. Regular check-ups are important. The disease makes a stroke, eye problems and damage to the lungs, heart and kidneys more likely.',
         source: { label: 'NHS', url: 'https://www.nhs.uk/conditions/sickle-cell-disease/' },
       },
       {
@@ -101,13 +101,13 @@ export const conditions = [
       {
         date: 'December 2023',
         title: 'Two gene therapies approved in the United States',
-        text: 'Casgevy and Lyfgenia change a patient’s own blood-making cells so they make healthier red blood cells. They are approved for people aged 12 and over with repeated pain crises.',
+        text: 'Casgevy and Lyfgenia change a person’s own blood-making cells. The cells then make healthier red blood cells. They are for people aged 12 and over who keep having pain crises.',
         url: 'https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease',
       },
       {
         date: 'Before 2023',
         title: 'A bone marrow transplant was the only cure',
-        text: 'It needs a matching donor, and the body can reject the new cells.',
+        text: 'It needs a donor whose cells match. The body can also reject the new cells.',
         url: 'https://www.nbcnews.com/health/health-news/fda-approves-cure-sickle-cell-disease-first-treatment-use-gene-editing-rcna127979',
       },
     ],
@@ -121,7 +121,7 @@ export const conditions = [
     summary:
       'Malaria is caused by a parasite that spreads through the bite of infected mosquitoes. It usually starts with fever, headache and chills. In Africa, about 3 in 4 malaria deaths are in children under 5.',
     statusNote:
-      'Malaria can be prevented and cured. It is treated with antimalarial medicines and needs treating quickly. Some people need care in hospital.',
+      'Malaria can be prevented and cured. It is treated with malaria medicines, and it needs treating quickly. Some people need care in hospital.',
     statusSource: [
       { label: 'WHO', url: 'https://www.who.int/news-room/fact-sheets/detail/malaria' },
       { label: 'NHS', url: 'https://www.nhs.uk/conditions/malaria/' },
@@ -150,7 +150,7 @@ export const conditions = [
       },
     ],
     urgent: {
-      intro: 'Call 112 or go to the nearest hospital emergency department straight away if someone with malaria has:',
+      intro: 'Call 112 or go to the nearest hospital now if someone with malaria has:',
       signs: [
         'extreme tiredness, confusion or is hard to wake',
         'more than one fit (seizure)',
@@ -190,19 +190,19 @@ export const conditions = [
       {
         date: 'December 2024',
         title: 'Nigeria starts giving the malaria vaccine',
-        text: 'The R21 vaccine was added to routine childhood vaccines in Kebbi and Bayelsa, the states with the highest malaria burden.',
+        text: 'Children in Kebbi and Bayelsa can now get the R21 vaccine with their other baby vaccines. These 2 states have the most malaria in Nigeria.',
         url: 'https://www.gavi.org/vaccineswork/nigerias-first-malaria-vaccine-roll-out-is-greeted-by-an-expectant-population',
       },
       {
         date: 'October 2023',
         title: 'WHO recommends a second vaccine, R21',
-        text: 'It joined RTS,S as a vaccine recommended for children.',
+        text: 'It is the second vaccine WHO recommends for children.',
         url: 'https://www.who.int/news-room/fact-sheets/detail/malaria',
       },
       {
         date: 'October 2021',
         title: 'WHO recommends the first malaria vaccine, RTS,S',
-        text: 'Recommended for children in areas where malaria spreads at moderate to high levels.',
+        text: 'It is for children in places where malaria is common.',
         url: 'https://www.who.int/news-room/fact-sheets/detail/malaria',
       },
     ],

@@ -208,7 +208,112 @@ export const conditions = [
     ],
     habits: [],
   },
-  { slug: 'lassa-fever', name: 'Lassa fever', trialQuery: 'Lassa Fever', status: null },
+  {
+    slug: 'lassa-fever',
+    name: 'Lassa fever',
+    nameInSentence: 'Lassa fever',
+    trialQuery: 'Lassa Fever',
+    status: 'no-cure',
+    summary:
+      'Lassa fever is caused by a virus. People mostly catch it from food or things in the home that rats have soiled with their pee or poo. About 8 in 10 people who catch it have mild symptoms or none.',
+    statusNote:
+      'There is no medicine yet that is proven to kill the Lassa virus. Early care in hospital, such as fluids and treating symptoms, helps more people survive. A medicine called ribavirin is often used, but it is not clear how well it works. There is no vaccine yet.',
+    statusSource: [{ label: 'WHO', url: 'https://www.who.int/news-room/fact-sheets/detail/lassa-fever' }],
+    author: 'Israel Femi Ojo',
+    reviewed: null,
+    updated: '24 December 2026',
+    figures: [
+      {
+        label: 'Confirmed cases in Nigeria in 2026, up to the end of November',
+        value: '1,266',
+        source: 'NCDC figures, reported by THISDAY',
+        url: 'https://www.thisdaylive.com/2026/12/16/nigeria-records-283-lassa-fever-deaths-case-fatality-rises-to-22-4/',
+      },
+      {
+        label: 'Deaths among those cases',
+        value: '283',
+        source: 'NCDC figures, reported by THISDAY',
+        url: 'https://www.thisdaylive.com/2026/12/16/nigeria-records-283-lassa-fever-deaths-case-fatality-rises-to-22-4/',
+      },
+      {
+        label: 'Confirmed cases in Nigeria that died in 2026',
+        value: 'About 1 in 5',
+        source: 'NCDC figures, reported by THISDAY',
+        url: 'https://www.thisdaylive.com/2026/12/16/nigeria-records-283-lassa-fever-deaths-case-fatality-rises-to-22-4/',
+      },
+    ],
+    urgent: {
+      intro: 'Call 112 or go to the nearest hospital now if someone who may have Lassa fever has:',
+      signs: [
+        'bleeding from the mouth, nose or other parts of the body',
+        'a swollen face',
+        'trouble breathing',
+        'fits (seizures)',
+        'confusion, or is hard to wake',
+      ],
+      source: { label: 'WHO', url: 'https://www.who.int/news-room/fact-sheets/detail/lassa-fever' },
+    },
+    help: {
+      text: 'For symptoms, tests and treatment, see:',
+      links: [{ label: 'WHO: Lassa fever', url: 'https://www.who.int/news-room/fact-sheets/detail/lassa-fever' }],
+    },
+    sections: [
+      {
+        heading: 'Get care early',
+        text: 'See a doctor early if you have a fever, weakness, headache or bleeding. Early care makes it more likely that a person survives. It also helps stop the virus spreading.',
+        source: { label: 'NCDC, reported by THISDAY', url: 'https://www.thisdaylive.com/2026/12/16/nigeria-records-283-lassa-fever-deaths-case-fatality-rises-to-22-4/' },
+      },
+      {
+        heading: 'Symptoms',
+        text: 'Symptoms start 2 to 21 days after catching the virus. They come on slowly, starting with:',
+        items: ['a fever', 'weakness', 'a headache'],
+        after: 'Later, a person may have a sore throat, muscle pain, chest pain, tummy pain, a cough, diarrhoea, or feel or be sick.',
+        source: { label: 'WHO', url: 'https://www.who.int/news-room/fact-sheets/detail/lassa-fever' },
+      },
+      {
+        heading: 'How it spreads',
+        text: 'The virus lives in a type of rat called Mastomys. The rats do not get ill. People catch it from:',
+        items: [
+          'food or household things soiled by the rats’ pee or poo',
+          'touching the rats',
+          'the blood, pee, poo or other body fluids of a sick person',
+        ],
+        after: 'Spread between people is much less common. It mostly happens in hospitals, for example through reused needles. Lassa fever does not spread through the air.',
+        source: { label: 'WHO', url: 'https://www.who.int/news-room/fact-sheets/detail/lassa-fever' },
+      },
+      {
+        heading: 'After Lassa fever',
+        text: 'Recovery can take a long time. Up to 1 in 4 people who recover suddenly lose some hearing. This is usually for good. Lassa fever is very dangerous in late pregnancy, for both the mother and the baby.',
+        source: { label: 'WHO', url: 'https://www.who.int/news-room/fact-sheets/detail/lassa-fever' },
+      },
+      {
+        heading: 'How to prevent it',
+        items: [
+          'Store grain and food in containers rats cannot get into.',
+          'Keep your home clean.',
+          'Throw rubbish away far from the house.',
+          'Cook food well.',
+          'If you care for someone who is ill, avoid touching their blood and body fluids.',
+        ],
+        source: { label: 'WHO', url: 'https://www.who.int/news-room/fact-sheets/detail/lassa-fever' },
+      },
+    ],
+    research: [
+      {
+        date: 'December 2024',
+        title: 'Still no approved medicine or vaccine',
+        text: 'Several vaccines and medicines are being tested. WHO says people with Lassa fever should ideally take part in clinical trials of treatments.',
+        url: 'https://www.who.int/news-room/fact-sheets/detail/lassa-fever',
+      },
+      {
+        date: '1969',
+        title: 'The virus is first found in Nigeria',
+        text: 'Scientists first found the Lassa virus in Nigeria in 1969.',
+        url: 'https://www.who.int/news-room/fact-sheets/detail/lassa-fever',
+      },
+    ],
+    habits: [],
+  },
   { slug: 'hiv', name: 'HIV', trialQuery: 'HIV', status: null },
   { slug: 'hypertension', name: 'Hypertension', trialQuery: 'Hypertension', status: null },
 ];

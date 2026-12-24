@@ -33,7 +33,7 @@ export default async function ConditionPage({ params }) {
           <p className="quiet">This page is not ready yet.</p>
           {trials && (
             <p>
-              {trials.running.toLocaleString()} studies on {c.name.toLowerCase()} are running
+              {trials.running.toLocaleString()} studies on {c.nameInSentence ?? c.name.toLowerCase()} are running
               now. <Link href={`/conditions/${c.slug}/research`}>See the studies</Link>
             </p>
           )}
@@ -148,7 +148,7 @@ export default async function ConditionPage({ params }) {
           <h2>Research</h2>
           {trials && (
             <p>
-              {trials.running.toLocaleString()} studies on {c.name.toLowerCase()} are running
+              {trials.running.toLocaleString()} studies on {c.nameInSentence ?? c.name.toLowerCase()} are running
               now. Over the years, {trials.inNigeria.toLocaleString()} studies have included a
               site in Nigeria.
             </p>

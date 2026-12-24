@@ -1,6 +1,8 @@
 import { conditions, getCondition } from '@/data/conditions';
 import StatusChip from '@/components/StatusChip';
 import Link from 'next/link';
+import { ViewTransition } from 'react';
+import Interactive from '@/components/Interactive';
 import { getTrials, getPapers, longDate } from '@/lib/research';
 
 // [slug] in the folder name means one template makes a page per condition:
@@ -44,10 +46,13 @@ export default async function ConditionPage({ params }) {
 
   return (
     <>
-      {/* 1. Status header */}
+      {/* 1. Status header. It shares a name with the home page card, so the card grows into it. */}
       <section className="condition-head">
-        <div className="container">
-          <h1>{c.name}</h1>
+        <ViewTransition name={`card-${c.slug}`} share="morph" default="none">
+          <div className="container head-card">
+            <ViewTransition name={`title-${c.slug}`} share="morph" default="none">
+              <h1>{c.name}</h1>
+            </ViewTransition>
           <p>
             <StatusChip status={c.status} />{' '}
             <Link href="/about#status" className="quiet">
@@ -55,7 +60,8 @@ export default async function ConditionPage({ params }) {
             </Link>
           </p>
           <p>{c.summary}</p>
-        </div>
+          </div>
+        </ViewTransition>
       </section>
 
       {/* 2. Urgent signs, high on the page like the NHS */}
@@ -117,6 +123,7 @@ export default async function ConditionPage({ params }) {
               </ul>
             )}
             {sec.after && <p>{sec.after}</p>}
+            {sec.interactive && <Interactive {...sec.interactive} />}
             <p className="quiet">
               Source:{' '}
               {[sec.source].flat().map((src, i) => (

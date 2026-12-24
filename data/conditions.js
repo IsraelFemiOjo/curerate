@@ -66,7 +66,8 @@ export const conditions = [
           '1 in 2 chance of sickle cell trait (AS)',
           '1 in 4 chance of neither (AA)',
         ],
-        after: 'A blood test can show your genotype.',
+        after: 'A blood test can show your genotype. Pick two parents below to see the chances for their children.',
+        interactive: { kind: 'genotype' },
         source: { label: 'CDC', url: 'https://www.cdc.gov/sickle-cell/sickle-cell-trait/index.html' },
       },
       {
@@ -183,7 +184,12 @@ export const conditions = [
           'Use window screens, coils or vaporisers.',
           'Ask at your health centre whether your child can get the malaria vaccine.',
         ],
-        source: { label: 'WHO', url: 'https://www.who.int/news-room/fact-sheets/detail/malaria' },
+        after: 'Treated nets almost halve bouts of malaria. In the trials, there were about 178 bouts for every 1,000 people without nets, and about 96 with treated nets.',
+        interactive: { kind: 'nets', without: 178, withNets: 96 },
+        source: [
+          { label: 'WHO', url: 'https://www.who.int/news-room/fact-sheets/detail/malaria' },
+          { label: 'Cochrane review, 2018', url: 'https://www.cochrane.org/CD000363/INFECTN_insecticide-treated-nets-preventing-malaria' },
+        ],
       },
     ],
     research: [
@@ -224,18 +230,6 @@ export const conditions = [
     updated: '24 December 2026',
     figures: [
       {
-        label: 'Confirmed cases in Nigeria in 2026, up to 6 December',
-        value: '1,294',
-        source: 'NCDC, week 50 report',
-        url: 'https://ncdc.gov.ng/themes/common/files/sitreps/27bdd4c49b196b7937595fd642e0e46d.pdf',
-      },
-      {
-        label: 'Deaths among those cases',
-        value: '288',
-        source: 'NCDC, week 50 report',
-        url: 'https://ncdc.gov.ng/themes/common/files/sitreps/27bdd4c49b196b7937595fd642e0e46d.pdf',
-      },
-      {
         label: 'Confirmed cases in Nigeria that died in 2026',
         value: 'About 1 in 5',
         source: 'NCDC, week 50 report',
@@ -264,6 +258,12 @@ export const conditions = [
       links: [{ label: 'WHO: Lassa fever', url: 'https://www.who.int/news-room/fact-sheets/detail/lassa-fever' }],
     },
     sections: [
+      {
+        heading: 'Lassa fever in Nigeria in 2026',
+        text: 'Each dot is one confirmed case in Nigeria this year, up to 6 December. The dark dots are the people who died.',
+        interactive: { kind: 'deaths', cases: 1294, deaths: 288 },
+        source: { label: 'NCDC, week 50 report', url: 'https://ncdc.gov.ng/themes/common/files/sitreps/27bdd4c49b196b7937595fd642e0e46d.pdf' },
+      },
       {
         heading: 'Get care early',
         text: 'Care in hospital that starts early helps more people survive. In Nigeria, many people reach care late, and the NCDC says this is one reason more people are dying.',

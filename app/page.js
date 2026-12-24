@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { ViewTransition } from 'react';
 import { conditions } from '@/data/conditions';
 import StatusChip from '@/components/StatusChip';
 
@@ -21,10 +22,16 @@ export default function Home() {
             {/* .map() repeats the card once for every condition in the data file */}
             {/* Only pages that are finished are listed */}
             {conditions.filter((c) => c.summary).map((c) => (
-              <Link key={c.slug} href={`/conditions/${c.slug}`} className="card">
-                <h3>{c.name}</h3>
-                <StatusChip status={c.status} />
-              </Link>
+              // The card and the condition page header share a name, so tapping
+              // the card makes it grow into the page instead of jumping.
+              <ViewTransition key={c.slug} name={`card-${c.slug}`} share="morph" default="none">
+                <Link href={`/conditions/${c.slug}`} className="card">
+                  <ViewTransition name={`title-${c.slug}`} share="morph" default="none">
+                    <h3>{c.name}</h3>
+                  </ViewTransition>
+                  <StatusChip status={c.status} />
+                </Link>
+              </ViewTransition>
             ))}
           </div>
         </div>

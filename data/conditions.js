@@ -224,22 +224,28 @@ export const conditions = [
     updated: '24 December 2026',
     figures: [
       {
-        label: 'Confirmed cases in Nigeria in 2026, up to the end of November',
-        value: '1,266',
-        source: 'NCDC figures, reported by THISDAY',
-        url: 'https://www.thisdaylive.com/2026/12/16/nigeria-records-283-lassa-fever-deaths-case-fatality-rises-to-22-4/',
+        label: 'Confirmed cases in Nigeria in 2026, up to 6 December',
+        value: '1,294',
+        source: 'NCDC, week 50 report',
+        url: 'https://ncdc.gov.ng/themes/common/files/sitreps/27bdd4c49b196b7937595fd642e0e46d.pdf',
       },
       {
         label: 'Deaths among those cases',
-        value: '283',
-        source: 'NCDC figures, reported by THISDAY',
-        url: 'https://www.thisdaylive.com/2026/12/16/nigeria-records-283-lassa-fever-deaths-case-fatality-rises-to-22-4/',
+        value: '288',
+        source: 'NCDC, week 50 report',
+        url: 'https://ncdc.gov.ng/themes/common/files/sitreps/27bdd4c49b196b7937595fd642e0e46d.pdf',
       },
       {
         label: 'Confirmed cases in Nigeria that died in 2026',
         value: 'About 1 in 5',
-        source: 'NCDC figures, reported by THISDAY',
-        url: 'https://www.thisdaylive.com/2026/12/16/nigeria-records-283-lassa-fever-deaths-case-fatality-rises-to-22-4/',
+        source: 'NCDC, week 50 report',
+        url: 'https://ncdc.gov.ng/themes/common/files/sitreps/27bdd4c49b196b7937595fd642e0e46d.pdf',
+      },
+      {
+        label: 'Cases that were in Ondo, Bauchi, Taraba, Edo and Benue',
+        value: 'Almost 9 in 10',
+        source: 'NCDC, week 50 report',
+        url: 'https://ncdc.gov.ng/themes/common/files/sitreps/27bdd4c49b196b7937595fd642e0e46d.pdf',
       },
     ],
     urgent: {
@@ -260,8 +266,11 @@ export const conditions = [
     sections: [
       {
         heading: 'Get care early',
-        text: 'See a doctor early if you have a fever, weakness, headache or bleeding. Early care makes it more likely that a person survives. It also helps stop the virus spreading.',
-        source: { label: 'NCDC, reported by THISDAY', url: 'https://www.thisdaylive.com/2026/12/16/nigeria-records-283-lassa-fever-deaths-case-fatality-rises-to-22-4/' },
+        text: 'Care in hospital that starts early helps more people survive. In Nigeria, many people reach care late, and the NCDC says this is one reason more people are dying.',
+        source: [
+          { label: 'WHO', url: 'https://www.who.int/news-room/fact-sheets/detail/lassa-fever' },
+          { label: 'NCDC', url: 'https://ncdc.gov.ng/themes/common/files/sitreps/27bdd4c49b196b7937595fd642e0e46d.pdf' },
+        ],
       },
       {
         heading: 'Symptoms',

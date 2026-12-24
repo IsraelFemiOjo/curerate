@@ -117,9 +117,15 @@ export default async function ConditionPage({ params }) {
               </ul>
             )}
             {sec.after && <p>{sec.after}</p>}
-            <a className="quiet" href={sec.source.url}>
-              Source: {sec.source.label}
-            </a>
+            <p className="quiet">
+              Source:{' '}
+              {[sec.source].flat().map((src, i) => (
+                <span key={src.url}>
+                  {i > 0 && ', '}
+                  <a href={src.url}>{src.label}</a>
+                </span>
+              ))}
+            </p>
           </div>
         </section>
       ))}

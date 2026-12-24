@@ -55,7 +55,7 @@ export default async function ResearchPage({ params }) {
             <ItemList
               items={trials.latestRunning}
               detail={(t) =>
-                [nice(t.status), t.phases.map(phase).join(', '), t.lastUpdate && `Updated ${t.lastUpdate}`]
+                [nice(t.status), t.phases.map(phase).join(', '), t.lastUpdate && `Updated ${longDate(t.lastUpdate)}`]
                   .filter(Boolean)
                   .join(' · ')
               }
@@ -75,13 +75,13 @@ export default async function ResearchPage({ params }) {
           <>
             <h2 className="subhead">Newest papers</h2>
             <p>{papers.lastYear.toLocaleString()} papers in the past year.</p>
-            <ItemList items={papers.latest} detail={(p) => `${p.journal} · ${p.date}`} />
+            <ItemList items={papers.latest} detail={(p) => `${p.journal} · ${longDate(p.date)}`} />
 
             {papers.latestNigeria.length > 0 && (
               <>
                 <h2 className="subhead">Newest papers that mention Nigeria</h2>
                 <p>{papers.lastYearNigeria.toLocaleString()} papers in the past year.</p>
-                <ItemList items={papers.latestNigeria} detail={(p) => `${p.journal} · ${p.date}`} />
+                <ItemList items={papers.latestNigeria} detail={(p) => `${p.journal} · ${longDate(p.date)}`} />
               </>
             )}
           </>

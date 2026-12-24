@@ -19,10 +19,7 @@ export default function RootLayout({ children }) {
             </Link>
             <nav className="nav">
               <Link href="/#conditions">Conditions</Link>
-              <a href="#">Numbers</a>
-              <a href="#">Research</a>
-              <a href="#">Updates</a>
-              <a href="#">Sources</a>
+              <Link href="/about">About</Link>
             </nav>
           </div>
         </header>

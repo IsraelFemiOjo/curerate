@@ -239,6 +239,19 @@ h3 {
   padding: 20px;
 }
 
+/* ===== Urgent signs ===== */
+.urgent {
+  background: #fdf1ef;
+  border-radius: var(--radius);
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.urgent p:first-child {
+  font-weight: 600;
+  margin-top: 0;
+}
+
 /* ===== Trial list ===== */
 .subhead {
   font-size: 18px;

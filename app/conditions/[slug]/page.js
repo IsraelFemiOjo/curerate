@@ -48,21 +48,56 @@ export default async function ConditionPage({ params }) {
       <section className="condition-head">
         <div className="container">
           <h1>{c.name}</h1>
-          <StatusChip status={c.status} />
+          <p>
+            <StatusChip status={c.status} />{' '}
+            <Link href="/about#status" className="quiet">
+              What this means
+            </Link>
+          </p>
           <p>{c.summary}</p>
-          <p className="updated">Page last updated: {c.updated}</p>
         </div>
       </section>
 
-      {/* 2. Is there a cure */}
+      {/* 2. Urgent signs, high on the page like the NHS */}
+      <section className="section">
+        <div className="container">
+          <h2>When to get medical help</h2>
+          <div className="urgent">
+            <p>{c.urgent.intro}</p>
+            <ul>
+              {c.urgent.signs.map((sign) => (
+                <li key={sign}>{sign}</li>
+              ))}
+            </ul>
+            <p className="quiet">
+              Based on <a href={c.urgent.source.url}>{c.urgent.source.label}</a> guidance.
+            </p>
+          </div>
+          <p>{c.help.text}</p>
+          <ul>
+            {c.help.links.map((l) => (
+              <li key={l.url}>
+                <a href={l.url}>{l.label}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* 3. Is there a cure */}
       <section className="section">
         <div className="container">
           <h2>Treatment and cure</h2>
-          <div className="note">{c.statusNote}</div>
+          <div className="note">
+            <p>{c.statusNote}</p>
+            <a className="quiet" href={c.statusSource.url}>
+              Source: {c.statusSource.label}
+            </a>
+          </div>
         </div>
       </section>
 
-      {/* 3. Numbers */}
+      {/* 4. Numbers */}
       <section className="section">
         <div className="container">
           <h2>Numbers</h2>
@@ -77,21 +112,6 @@ export default async function ConditionPage({ params }) {
               </div>
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* 4. Signs and help: we link out instead of writing our own advice */}
-      <section className="section">
-        <div className="container">
-          <h2>Symptoms and when to get medical help</h2>
-          <p>{c.help.text}</p>
-          <ul>
-            {c.help.links.map((l) => (
-              <li key={l.url}>
-                <a href={l.url}>{l.label}</a>
-              </li>
-            ))}
-          </ul>
         </div>
       </section>
 
@@ -130,6 +150,18 @@ export default async function ConditionPage({ params }) {
               Figures from ClinicalTrials.gov and PubMed, checked {longDate(trials.checked)}.
             </p>
           )}
+        </div>
+      </section>
+      {/* 6. Who wrote it and when: the JAMA trust checks */}
+      <section className="section">
+        <div className="container">
+          <p className="quiet">
+            Written by {c.author}.{' '}
+            {c.reviewed
+              ? `Reviewed by ${c.reviewed.by} on ${c.reviewed.date}.`
+              : 'Not yet reviewed by a doctor.'}{' '}
+            Page last updated: {c.updated}. <Link href="/about">About CureRate</Link>
+          </p>
         </div>
       </section>
     </>

@@ -65,8 +65,10 @@ await mkdir('data/papers', { recursive: true });
 
 for (const c of conditions) {
   if (!c.trialQuery) continue; // same search term as the trials
-  const worldwide = await search(c.trialQuery, 5);
-  const nigeria = await search(`${c.trialQuery} AND Nigeria`, 5);
+  // [Title/Abstract] keeps out papers that only mention the condition in passing.
+  const topic = `${c.paperQuery ?? c.trialQuery}[Title/Abstract]`;
+  const worldwide = await search(topic, 5);
+  const nigeria = await search(`${topic} AND Nigeria[Title/Abstract]`, 5);
 
   const summary = {
     checked: new Date().toISOString().slice(0, 10),

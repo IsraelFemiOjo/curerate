@@ -90,14 +90,41 @@ export default async function ConditionPage({ params }) {
           <h2>Treatment and cure</h2>
           <div className="note">
             <p>{c.statusNote}</p>
-            <a className="quiet" href={c.statusSource.url}>
-              Source: {c.statusSource.label}
-            </a>
+            <p className="quiet">
+              Source:{' '}
+              {[c.statusSource].flat().map((src, i) => (
+                <span key={src.url}>
+                  {i > 0 && ', '}
+                  <a href={src.url}>{src.label}</a>
+                </span>
+              ))}
+            </p>
           </div>
         </div>
       </section>
 
-      {/* 4. Numbers */}
+      {/* 4. More about it: how it spreads, prevention, daily habits, supporting someone */}
+      {(c.sections ?? []).map((sec) => (
+        <section className="section" key={sec.heading}>
+          <div className="container">
+            <h2>{sec.heading}</h2>
+            {sec.text && <p>{sec.text}</p>}
+            {sec.items && (
+              <ul>
+                {sec.items.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            )}
+            {sec.after && <p>{sec.after}</p>}
+            <a className="quiet" href={sec.source.url}>
+              Source: {sec.source.label}
+            </a>
+          </div>
+        </section>
+      ))}
+
+      {/* 5. Numbers */}
       <section className="section">
         <div className="container">
           <h2>Numbers</h2>

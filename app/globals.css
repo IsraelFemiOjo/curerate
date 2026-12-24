@@ -210,7 +210,7 @@ h3 {
 }
 
 .figure-value {
-  font-size: 28px;
+  font-size: clamp(22px, 5vw, 28px); /* a little smaller on phones so numbers fit */
   font-weight: 700;
   line-height: 1.2;
 }

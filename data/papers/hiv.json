@@ -1,8 +1,15 @@
 {
-  "checked": "2026-12-24",
-  "lastYear": 15568,
-  "lastYearNigeria": 258,
+  "checked": "2026-12-25",
+  "lastYear": 15554,
+  "lastYearNigeria": 257,
   "latest": [
+    {
+      "id": "43241331",
+      "title": "Zambian female university students' rationalisations for their intention to use HIV PrEP: Findings from a mixed methods analysis.",
+      "journal": "Global public health",
+      "date": "2026 Dec 24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241331/"
+    },
     {
       "id": "43212758",
       "title": "Long-acting cabotegravir for PrEP in practice: feasibility and acceptability of the implementation process from healthcare providers in the PILLAR study.",
@@ -30,13 +37,6 @@
       "journal": "Virulence",
       "date": "2026 Oct 5",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42834659/"
-    },
-    {
-      "id": "43228523",
-      "title": "Miliary tuberculosis complicated by acute respiratory distress syndrome: A deadly combination or a mismanaged entity? A case series from a tertiary care centre in India.",
-      "journal": "The Indian journal of tuberculosis",
-      "date": "2026 Jul 30",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43228523/"
     }
   ],
   "latestNigeria": [
